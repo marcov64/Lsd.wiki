@@ -17,19 +17,19 @@ To uninstall LSD, simply delete the LSD folder chosen during installation. To re
 
 ### Windows (versions 7+)
 
-Download the Windows installer executable (e.g. **LSD-installer-windows-8-0-stable-1.exe**). After the download, double-click on the installer file, and follow the instructions. The installer executable can be deleted after the installation.
+Download the Windows installer executable (e.g. `LSD-installer-windows-8-0-stable-1.exe`). After the download, double-click on the installer file, and follow the instructions. The installer executable can be deleted after the installation.
 
 **IMPORTANT**: from version 8.0 and higher, LSD supports only Windows 64-bit. If you must run LSD in a Windows 32-bit computer, please use the 7.2 version which can be downloaded from the same site indicated below. If you are unsure of the version of Windows in your computer, please check in "Windows > Settings > System > About > System type".
 
 ### macOS (versions 10.10+)
 
-Download the macOS installer package (e.g. **LSD-installer-mac-8-0-stable-1.dmg**). After the download, double-click on the package file to mount it, double-click on the LSD Installer application, and follow the instructions. The installer package can be unmounted and deleted after the installation.
+Download the macOS installer package (e.g. `LSD-installer-mac-8-0-stable-1.dmg`). After the download, double-click on the package file to mount it, double-click on the LSD Installer application, and follow the instructions. The installer package can be unmounted and deleted after the installation.
 
 **IMPORTANT**: please pay attention to the Terminal windows opened by the installer. They may require your interaction, according to the instructions of the installer. Do not close any Terminal window which is not inactive. If the Terminal window is closed or interrupted by accident, please cancel the installation and restart.
 
 ### Linux
 
-Download the installer script package (e.g. **LSD-installer-linux-8-0-stable-1.zip**). After the download, extract and execute the installer script. If your file manager does not support extracting compressed files or executing scripts directly, open a terminal, and type (replacing the X's with the actual values):
+Download the installer script package (e.g. `LSD-installer-linux-8-0-stable-1.zip`). After the download, extract and execute the installer script. If your file manager does not support extracting compressed files or executing scripts directly, open a terminal, and type (replacing the X's with the actual values):
 
     cd ~/Downloads
     unzip LSD-installer-linux-8-X-xxxx-X.sh
