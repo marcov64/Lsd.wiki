@@ -46,7 +46,7 @@ You may have to adjust the download directory according to your computer. When t
 
 ## LSD on the web
 
-For documentation, tutorials and coursers:
+For documentation, tutorials and courses:
 
 **[labsimdev.org](http://www.labsimdev.org)**
 
