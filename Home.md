@@ -11,7 +11,9 @@ Users looking for the current development (unstable) version may try the "Pre-re
 
 ## LSD installation
 
-There are automatic installers for each of the supported platforms. The installers install just the required LSD files for each version and also try to install any missing required software/package, like Gnuplot, MultiTail, etc.
+There are automatic installers for each supported operating system. The installers just copy the required LSD files for each computer and also try to install any missing required software/package, like Gnuplot, MultiTail, etc. 
+
+To uninstall LSD, simply delete the LSD folder chosen during installation. To remove the additional software/packages installed by LSD, please use your computer standard uninstallation tools.
 
 ### Windows (versions 7+)
 
