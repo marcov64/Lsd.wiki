@@ -15,28 +15,28 @@ There are automatic installers for each of the supported platforms. The installe
 
 ### Windows (versions 7+)
 
-Download the Windows installer executable (e.g. LSD-installer-windows-8-0-stable-1.exe). After the download, double-click on the installer file, and follow the instructions. The installer executable can be deleted after the installation.
+Download the Windows installer executable (e.g. **LSD-installer-windows-8-0-stable-1.exe**). After the download, double-click on the installer file, and follow the instructions. The installer executable can be deleted after the installation.
 
 IMPORTANT: from version 8.0 and higher, LSD supports only Windows 64-bit. If you must run LSD in a Windows 32-bit computer, please use the 7.2 version which can be downloaded from the same site indicated below. If you are unsure of the version of Windows in your computer, please check in "Windows > Settings > System > About > System type".
 
 ### macOS (versions 10.10+)
 
-Download the macOS installer package (e.g. LSD-installer-mac-8-0-stable-1.dmg). After the download, double-click on the package file to mount it, double-click on the LSD Installer application, and follow the instructions. The installer package can be unmounted and deleted after the installation.
+Download the macOS installer package (e.g. **LSD-installer-mac-8-0-stable-1.dmg**). After the download, double-click on the package file to mount it, double-click on the LSD Installer application, and follow the instructions. The installer package can be unmounted and deleted after the installation.
 
 ### Linux
 
-Download the installer script package (e.g. LSD-installer-linux-8-0-stable-1.zip). After the download, extract and execute the installer script. If your file manager does not support extracting compressed files or executing scripts directly, open a terminal, and type (replacing the X's with the actual values):
+Download the installer script package (e.g. **LSD-installer-linux-8-0-stable-1.zip**). After the download, extract and execute the installer script. If your file manager does not support extracting compressed files or executing scripts directly, open a terminal, and type (replacing the X's with the actual values):
 
- cd ~/Downloads
+` cd ~/Downloads
  unzip LSD-installer-linux-8-X-xxxx-X.sh
- ./LSD-installer-linux-8-X-xxxx-X.sh
+ ./LSD-installer-linux-8-X-xxxx-X.sh`
 
 You may have to adjust the download directory according to your computer. When the LSD installer program opens, follow the instructions to install LSD and the required packages. The installer requires Tcl/Tk to be installed. This is the default in most distributions. The installer script will ask you to install Tcl/Tk if this is not the case. The installer package and script can be deleted after the installation.
 
 IMPORTANT: from version 8.0 and higher, LSD requires GNU gcc/g++ compiler version 6.4+ and Tcl/Tk 8.6+. If you must run LSD in a older computer, please use the 7.2 version which can be downloaded from the same site indicated above. If you are unsure of the versions installed in your computer, please type in terminal: 
 
- g++ -version
- echo 'puts $tcl_version;exit 0' | tclsh
+` g++ -version
+ echo 'puts $tcl_version;exit 0' | tclsh`
 
 ## LSD on the web
 
