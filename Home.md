@@ -13,7 +13,7 @@ Users looking for the current development (unstable) version may try the "Pre-re
 
 There are automatic installers for each supported operating system. The installers just copy the required LSD files for each computer and also try to install any missing required software/package, like Gnuplot, MultiTail, etc. 
 
-In case of problems with the installers, please check the detailed instructions in file `Readme.txt` for manually installing LSD using the source files.
+In case of problems with the installers, please check the detailed instructions in file [`Readme.txt`](https://github.com/marcov64/Lsd/blob/8.0-beta/Readme.txt) for manually installing LSD using the source files.
 
 To uninstall LSD, simply delete the LSD folder chosen during installation. To remove the additional software/packages installed by LSD, please use your computer standard uninstallation tools.
 
