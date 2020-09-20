@@ -41,7 +41,7 @@ You may have to adjust the download directory according to your computer. When t
 
 **IMPORTANT**: from version 8.0 and higher, LSD requires GNU gcc/g++ compiler version 6.4+ and Tcl/Tk 8.6+. If you must run LSD in a older Linux distribution, please use the 7.2 version which can be downloaded from the same site indicated above. If you are unsure of the versions installed in your computer, please type in terminal: 
 
-    g++ -version
+    g++ --version
     echo 'puts $tcl_version;exit 0' | tclsh
 
 ## LSD on the web
