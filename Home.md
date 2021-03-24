@@ -11,7 +11,7 @@ Users looking for the current development (unstable) version may try the "Pre-re
 
 ## LSD installation
 
-There are automatic installers for each supported operating system. The installers just copy the required LSD files for each computer and also try to install any missing required software/package, like Gnuplot, MultiTail, etc. 
+There are automatic installers for each supported operating system. The installers just copy the required LSD files for each computer and also try to install any missing required software/package, like Gnuplot, MultiTail, etc. If there are errors or warnings during the installation they are saved to the `installer.err` file in the installation folder. This file must be sent to developers when asking for help on installation problems.
 
 In case of problems with the installers, please check the detailed instructions in file [`Readme.txt`](https://github.com/marcov64/Lsd/blob/8.0-beta/Readme.txt) for manually installing LSD using the source files.
 
