@@ -19,7 +19,7 @@ To uninstall LSD, simply delete the LSD folder chosen during installation. To re
 
 ### Windows (versions 7+)
 
-Download the Windows installer package (e.g. `LSD-installer-windows-8-0-stable-2.zip`). After the download, extract the content, double-click on the executable installer file (e.g. LSD-installer-windows-8-0-stable-2.exe), and follow the instructions. The package and the executable files can be deleted after the installation.
+Download the Windows installer package (e.g. `LSD-installer-windows-8-0-stable-2.zip`). After the download, extract the content, double-click on the executable installer file (e.g. `LSD-installer-windows-8-0-stable-2.exe`), and follow the instructions. The package and the executable files can be deleted after the installation.
 
 **IMPORTANT**: from version 8.0 and higher, LSD supports only Windows 64-bit. If you must run LSD in a Windows 32-bit computer, please use the 7.2 version which can be downloaded from the same site indicated below. If you are unsure of the version of Windows in your computer, please check in "Windows > Settings > System > About > System type".
 
