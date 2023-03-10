@@ -34,8 +34,8 @@ Download the macOS installer package (e.g. `LSD-installer-mac-8-0-stable-2.dmg`)
 Download the installer script package (e.g. `LSD-installer-linux-8-0-stable-2.zip`). After the download, extract and execute the installer script. If your file manager does not support extracting compressed files or executing scripts directly, open a terminal, and type (replacing the X's with the actual values):
 
     cd ~/Downloads
-    unzip LSD-installer-linux-8-X-xxxx-X.sh
-    ./LSD-installer-linux-8-X-xxxx-X.sh
+    unzip LSD-installer-linux-8-0-stable-X.sh
+    ./LSD-installer-linux-8-0-stable-X.sh
 
 You may have to adjust the download directory according to your computer. When the LSD installer program opens, follow the instructions to install LSD and the required packages. The installer requires Tcl/Tk to be installed. This is the default in most distributions. The installer script will ask you to install Tcl/Tk if this is not the case. The installer package and script can be deleted after the installation.
 
